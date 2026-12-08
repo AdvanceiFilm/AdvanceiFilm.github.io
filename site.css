@@ -275,6 +275,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .hero.navy .hero-img{object-position:50% 60%}
 .hero.navy .actions{margin-bottom:24px}
 
-.compare{max-width:1040px}
-.compare img{aspect-ratio:16/9;height:auto}
-@media(max-width:700px){.compare{grid-template-columns:1fr}}
+.compare{max-width:900px}
+.compare img{aspect-ratio:1100/1204;height:auto}
+@media(max-width:700px){.compare{gap:8px}.compare figcaption{font-size:11px;left:8px;bottom:8px;padding:4px 8px}}
