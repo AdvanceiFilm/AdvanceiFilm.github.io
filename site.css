@@ -274,3 +274,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .hero.navy{padding-bottom:0;overflow:hidden}
 .hero.navy .hero-img{object-position:50% 60%}
 .hero.navy .actions{margin-bottom:24px}
+
+.compare{max-width:1040px}
+.compare img{aspect-ratio:16/9;height:auto}
+@media(max-width:700px){.compare{grid-template-columns:1fr}}
