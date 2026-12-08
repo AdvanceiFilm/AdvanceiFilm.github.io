@@ -265,3 +265,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 
 @media(min-width:761px){#how .steps{grid-template-columns:repeat(4,1fr)}}
 .compare{max-width:640px}
+
+/* bigger brand logo */
+.site-header .wrap{height:72px}
+.brand img{height:52px!important;width:auto}
+@media(max-width:720px){.site-header .wrap{height:60px}.brand img{height:40px!important}}
