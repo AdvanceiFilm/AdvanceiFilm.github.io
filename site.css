@@ -270,3 +270,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .site-header .wrap{height:72px}
 .brand img{height:52px!important;width:auto}
 @media(max-width:720px){.site-header .wrap{height:60px}.brand img{height:40px!important}}
+
+.hero.navy{padding-bottom:0;overflow:hidden}
+.hero.navy .hero-img{object-position:50% 60%}
+.hero.navy .actions{margin-bottom:24px}
