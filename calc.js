@@ -24,6 +24,7 @@
     $('rMax').textContent=fmt(p[1])+' '+L.u;
     $('rUnit').textContent=fmt(p[2]/a)+' '+L.per;
     $('rSum').textContent=L.sum(fmt(a),film);
+    $('rCta').href='quote.html?area='+Math.round(a)+'&film='+film;
   }
   range.addEventListener('input',function(){area.value=range.value;paint();calc()});
   area.addEventListener('input',function(){if(A()){range.value=Math.min(A(),range.max)}paint();calc()});
