@@ -241,7 +241,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .compare img{width:100%;aspect-ratio:640/920;object-fit:cover}
 .compare figcaption{position:absolute;left:12px;bottom:12px;background:rgba(2,10,58,.78);color:#fff;font-size:14px;padding:6px 12px;border-radius:999px}
 @media(max-width:600px){.compare{gap:10px}}
-.tile img.film{aspect-ratio:16/9;object-fit:cover}
+.tile img.film{aspect-ratio:16/9;object-fit:cover;height:auto}
 .badge{display:inline-block;background:#E6F4FF;color:var(--accent);font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;margin-top:8px}
 .ptable td.v b{font-size:20px}
 .faq{max-width:760px;margin:0 auto;text-align:left}
