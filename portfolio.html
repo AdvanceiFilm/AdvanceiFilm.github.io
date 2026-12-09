@@ -9,7 +9,7 @@
 <meta property="og:description" content="ผลงานติดตั้งฟิล์มนาโนเซรามิค Advancei Film">
 <meta property="og:image" content="assets/og.jpg">
 <link rel="icon" href="assets/favicon.png">
-<link rel="stylesheet" href="site.css?v=9">
+<link rel="stylesheet" href="site.css?v=10">
 </head>
 <body>
 <header class="site-header"><div class="wrap">
@@ -18,24 +18,28 @@
 <div class="langs" id="langs" role="group" aria-label="Language"><button type="button" data-l="th" aria-label="ไทย" title="ไทย"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true"><rect width="24" height="16" fill="#A51931"/><rect y="2.67" width="24" height="10.67" fill="#F4F5F8"/><rect y="5.33" width="24" height="5.33" fill="#2D2A4A"/></svg></button><button type="button" data-l="en" aria-label="English" title="English"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true"><rect width="24" height="16" fill="#fff"/><rect y="0.00" width="24" height="1.23" fill="#B22234"/><rect y="2.46" width="24" height="1.23" fill="#B22234"/><rect y="4.92" width="24" height="1.23" fill="#B22234"/><rect y="7.38" width="24" height="1.23" fill="#B22234"/><rect y="9.85" width="24" height="1.23" fill="#B22234"/><rect y="12.31" width="24" height="1.23" fill="#B22234"/><rect y="14.77" width="24" height="1.23" fill="#B22234"/><rect width="10" height="8.6" fill="#3C3B6E"/><circle cx="1.6" cy="1.4" r=".5" fill="#fff"/><circle cx="3.9" cy="1.4" r=".5" fill="#fff"/><circle cx="6.2" cy="1.4" r=".5" fill="#fff"/><circle cx="8.5" cy="1.4" r=".5" fill="#fff"/><circle cx="1.6" cy="3.6" r=".5" fill="#fff"/><circle cx="3.9" cy="3.6" r=".5" fill="#fff"/><circle cx="6.2" cy="3.6" r=".5" fill="#fff"/><circle cx="8.5" cy="3.6" r=".5" fill="#fff"/><circle cx="1.6" cy="5.8" r=".5" fill="#fff"/><circle cx="3.9" cy="5.8" r=".5" fill="#fff"/><circle cx="6.2" cy="5.8" r=".5" fill="#fff"/><circle cx="8.5" cy="5.8" r=".5" fill="#fff"/></svg></button></div>
 </div></header>
 <main>
-<div class="page-head"><div class="wrap"><h1 data-en="Portfolio">ผลงาน</h1><p data-en="Homes and condos we have filmed.">บ้านและคอนโดที่เราติดฟิล์มให้ลูกค้า</p></div></div>
-<section class="gray"><div class="wrap">
-<div class="empty"><h2 data-en="Project photos are coming soon">กำลังอัปโหลดภาพผลงาน</h2>
-<p data-en="We are adding before-and-after photos of finished jobs. To see projects like yours now, message us on LINE.">เรากำลังเพิ่มภาพก่อนและหลังติดฟิล์มจากงานจริง หากต้องการดูงานที่ใกล้เคียงกับบ้านคุณตอนนี้ ทักทาง LINE ได้เลย</p>
-<div class="actions"><a class="btn" href="https://line.me/R/ti/p/@advanceifilm" data-en="Ask for project photos">ขอดูภาพผลงานทาง LINE</a></div></div>
+<div class="page-head"><div class="wrap"><h1 data-en="Portfolio">ผลงาน</h1><p data-en="Real Advancei Film installations in homes, condos and shops. Tap a photo to enlarge it.">งานติดตั้งจริงของ Advancei Film ทั้งบ้าน คอนโด และร้านค้า แตะที่รูปเพื่อขยาย</p></div></div>
+<section class="psec"><div class="wrap">
+<div class="pfilter" id="pfilter" role="group" aria-label="ประเภทงาน"><button type="button" aria-pressed="true" data-t="all" data-en="All">ทั้งหมด</button><button type="button" aria-pressed="false" data-t="house" data-en="Homes">บ้าน</button><button type="button" aria-pressed="false" data-t="condo" data-en="Condos">คอนโด</button><button type="button" aria-pressed="false" data-t="shop" data-en="Shops">ร้านค้า</button></div>
+<div class="pgrid" id="pgrid"></div>
+<p class="note" data-en="All photos are from real Advancei installations. Results depend on the glass, the direction of the sun and the film chosen.">รูปทั้งหมดจากงานติดตั้งจริงของ Advancei ผลลัพธ์ขึ้นอยู่กับกระจก ทิศทางแดด และรุ่นฟิล์มที่เลือก</p>
+<div class="actions pcta"><a class="btn" href="quote.html" data-en="Get a quote for your home">ขอใบเสนอราคาสำหรับบ้านคุณ</a><a class="more" href="films.html" data-en="Compare our films">เทียบรุ่นฟิล์ม</a></div>
 </div></section>
+<div class="plb" id="plb" hidden role="dialog" aria-modal="true" aria-label="รูปผลงาน"><img alt=""><button type="button" class="lbx" aria-label="ปิด">&times;</button><button type="button" class="lbp" aria-label="รูปก่อนหน้า">&#8249;</button><button type="button" class="lbn" aria-label="รูปถัดไป">&#8250;</button></div>
 <section class="dark" id="contact"><div class="wrap">
 <h2 data-en="Talk to our team">คุยกับทีมงานได้เลย</h2>
-<p class="lede" data-en="Call, or add us on LINE and send photos of your windows for a free estimate.">โทร หรือเพิ่มเพื่อนใน LINE แล้วส่งรูปกระจกมา เราประเมินราคาให้ฟรี</p>
+<p class="lede" data-en="Call, or send photos of your windows on LINE or Facebook for a free estimate. Facebook chat is answered any time.">โทร หรือส่งรูปกระจกมาทาง LINE หรือ Facebook เราประเมินราคาให้ฟรี แชท Facebook ตอบตลอดเวลา</p>
 <dl class="facts">
 <div><dt data-en="Phone">โทรศัพท์</dt><dd><a href="tel:+66620707711">062-070-7711</a></dd></div>
 <div class="qr"><dd><a href="https://line.me/R/ti/p/@advanceifilm" aria-label="LINE Advancei Film"><img src="assets/line-qr.png" alt="QR code LINE @advanceifilm" width="300" height="300" loading="lazy"></a></dd></div>
 <div><dt>LINE</dt><dd><a href="https://line.me/R/ti/p/@advanceifilm">@advanceifilm</a></dd></div>
+<div><dt>Facebook</dt><dd><a href="https://www.facebook.com/advanceifilm" rel="noopener">facebook.com/advanceifilm</a></dd></div>
 </dl>
-<div class="actions"><a class="btn on-dark" href="tel:+66620707711" data-en="Call now">โทรเลย</a><a class="btn alt on-dark" href="https://line.me/R/ti/p/@advanceifilm" data-en="Add us on LINE">เพิ่มเพื่อน LINE</a></div>
+<div class="actions"><a class="btn on-dark" href="tel:+66620707711" data-en="Call now">โทรเลย</a><a class="btn alt on-dark" href="https://line.me/R/ti/p/@advanceifilm" data-en="Add us on LINE">เพิ่มเพื่อน LINE</a><a class="btn alt on-dark" href="https://m.me/advanceifilm" rel="noopener" data-en="Chat on Facebook">แชทผ่าน Facebook</a></div>
 </div></section>
 </main>
 <footer><div class="wrap"><span>&copy; บริษัท แอดวานซ์ ไอ จำกัด · Advancei Film</span><span data-en="Official IKOOL window film dealer">ตัวแทนจำหน่ายฟิล์ม IKOOL อย่างเป็นทางการ</span></div></footer>
+<script src="portfolio.js?v=1"></script>
 <script src="site.js?v=1"></script>
 <script src="anim.js?v=1"></script>
 </body>
