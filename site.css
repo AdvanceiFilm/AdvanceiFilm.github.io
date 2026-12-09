@@ -376,3 +376,9 @@ video.hero-img{display:block;background:#020A3A}
 .plb button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:999px;width:48px;height:48px;font-size:30px;line-height:1;cursor:pointer}
 .plb .lbx{top:12px;right:12px}.plb .lbp{left:12px;top:50%;transform:translateY(-50%)}.plb .lbn{right:12px;top:50%;transform:translateY(-50%)}
 @media(max-width:760px){.pgrid{grid-template-columns:1fr}}
+@media(max-width:720px){.nav a[href="index.html"]{display:none}.nav{gap:2px}}
+@media(max-width:400px){.nav a{padding-left:7px!important;padding-right:7px!important;font-size:14px}}
+@media(max-width:380px){.brand img{height:34px!important}.langs button{padding:4px!important}.langs button svg{width:20px;height:14px}.nav a.cta{padding-left:10px!important;padding-right:10px!important}}
+#contact .facts>div{min-width:0}
+#contact .facts dd a{overflow-wrap:anywhere}
+@media(min-width:761px){#contact .facts>div:first-child,#contact .facts .qr{grid-row:span 2}#contact .facts>div:nth-child(3){align-self:end}#contact .facts>div:nth-child(4){grid-column:3;align-self:start}}
