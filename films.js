@@ -16,17 +16,14 @@ var FILMS=[
   s:[[40,38,96,99.8,78],[60,20,97.1,99.8,86],[80,6.4,98.2,100,95]]},
  {id:'ds',ft:150,pk:'9,990',name:'Top Diamond',code:'DS',img:'film-ds-v1.jpg',warr:12,mil:2,tint:'#2d3034',def:1,
   th:'นาโนเซรามิกระดับพรีเมียม กันร้อนสูง ภายในสว่าง เคลียร์ชัด',en:'Premium nano ceramic. High heat rejection, bright clear view.',
-  s:[[40,38.2,98,99.9,75],[60,22.9,98.5,99.9,86],[80,11.6,99.9,100,93]]},
- {id:'tps',ft:150,pk:'9,990',name:'Titanium Prime Ultra',code:'TPS',img:'film-tps-v1.jpg',warr:12,mil:3,tint:'#2a2d31',def:1,
-  th:'ฟิล์มหนา 3 mil กึ่งนิรภัย ช่วยยึดเศษกระจกเมื่อแตก รับประกันยาวที่สุด',en:'Thicker 3 mil semi-safety film. Helps hold broken glass, longest warranty.',
-  s:[[40,39.6,96,99.9,75],[60,17.8,97,99.9,88],[80,8.3,98.9,99.9,90]]}
+  s:[[40,38.2,98,99.9,75],[60,22.9,98.5,99.9,86],[80,11.6,99.9,100,93]]}
 ];
 var OTHERS=[
  ['Emerald Green / Aquamarine','ฟิล์มใสเคลียร์ชัด สำหรับหน้าร้าน คาเฟ่ โชว์รูม ยังเห็นบรรยากาศภายใน · รับประกัน 7 ปี · 69 บาท/ตร.ฟุต','Clear film for shopfronts, cafés and showrooms. 7-year warranty. 69 THB/sq ft.'],
- ['Safety Film','ฟิล์มนิรภัย 2 / 4 / 8 mil ยึดเศษกระจกไม่ให้กระจายเมื่อแตก · 130-180 บาท/ตร.ฟุต','Safety film, 2 / 4 / 8 mil, holds broken glass together. 130-180 THB/sq ft.'],
- ['Matt (ฟิล์มฝ้า)','ฟิล์มฝ้าตกแต่ง บังสายตา สำหรับห้องน้ำและสำนักงาน · 55-79 บาท/ตร.ฟุต','Frosted decorative film for bathrooms and offices. 55-79 THB/sq ft.'],
- ['Super Blackout','ทึบแสง 100% สำหรับห้องที่ต้องการความมืดสนิท · 60 บาท/ตร.ฟุต','Blocks 100% of light, for rooms that need full darkness. 60 THB/sq ft.'],
- ['Silver Ultra','ฟิล์มปรอทมองทางเดียว สำหรับอาคารและสำนักงาน · 69-89 บาท/ตร.ฟุต','One-way mirror film for buildings and offices. 69-89 THB/sq ft.']
+ ['Silver Ultra (One Way)','ฟิล์มปรอทมองทางเดียว 4 เฉดสี สำหรับอาคารและสำนักงาน · รับประกัน 7 ปี · 69-89 บาท/ตร.ฟุต','One-way mirror film in 4 tones for buildings and offices. 7-year warranty. 69-89 THB/sq ft.'],
+ ['Frosted Privacy / Matt','ฟิล์มฝ้าตกแต่ง บังสายตา สำหรับห้องน้ำและกั้นห้องสำนักงาน · รับประกัน 5 ปี · 55-79 บาท/ตร.ฟุต','Frosted decorative film for bathrooms and office partitions. 5-year warranty. 55-79 THB/sq ft.'],
+ ['Super Black Out','ทึบแสง 100% มองไม่เห็นทั้งสองด้าน · รับประกัน 5 ปี · 60 บาท/ตร.ฟุต','Blocks 100% of light, opaque from both sides. 5-year warranty. 60 THB/sq ft.'],
+ ['Safety Film','ฟิล์มนิรภัย 2 / 4 / 8 mil ยึดเศษกระจกไม่ให้กระจายเมื่อแตก · 130-180 บาท/ตร.ฟุต','Safety film, 2 / 4 / 8 mil, holds broken glass together. 130-180 THB/sq ft.']
 ];
 var P='quote.html?film=';
 function card(f){

@@ -11,7 +11,7 @@ var P=[
  ['cafe','shop','Charcoal Ultra CH40',['ร้านกาแฟ','Coffee shop'],['หน้าร้านกระจกทั้งแผง ลดร้อนให้ลูกค้าที่นั่งริมกระจก','A full glass shopfront, cooler for customers by the windows.'],['d','n']],
  ['uv80','house','UV Ultra Ceramic UV80',['บ้านเดี่ยว 2 ชั้น · โถงเพดานสูง','Two-storey house · double-height hall'],['กระจกบานสูงที่รับแดดเต็ม ๆ ภายนอกดูเข้มสวย','Tall glass in full sun; a rich, even tint from outside.'],['b','a','b','a']],
  ['bs60','condo','Blue Sapphire BS60',['คอนโดและบ้านพักอาศัย','Condo and house'],['โทนดำแกมฟ้า มองวิวชัด กลางคืนยังเห็นข้างนอก','Blue-black tone, clear view, still see out at night.'],['d','d','n','n']],
- ['tps60','house','Titanium Prime Ultra TPS60',['บ้านเดี่ยว · หลังคากระจก','Detached house · glass roof'],['หลังคากระจกที่รับแดดตรง ใช้ฟิล์มหนา 3 mil','A glass roof in direct sun, fitted with thicker 3 mil film.'],['b','a']],
+ ['tps60','house','',['บ้านเดี่ยว · หลังคากระจก','Detached house · glass roof'],['หลังคากระจกที่รับแดดตรงทั้งวัน','A glass roof in direct sun all day.'],['b','a']],
  ['ch80','condo','Charcoal Ultra CH80',['ห้องนั่งเล่นติดระเบียง','Living room with balcony'],['ความเข้มสูงสุด เป็นส่วนตัวมากขึ้น','The darkest shade, for more privacy.'],['b','a']],
  ['pm80','house','Premier Nano Ceramic PM80',['ทาวน์โฮม','Townhome'],['ทั้งชั้นล่างและชั้นบน ภายนอกดูเรียบเสมอกัน','Ground and upper floors, an even look from the street.'],['b','a','b','a']],
  ['uv60','house','UV Ultra Ceramic UV60',['บ้านเดี่ยว 2 ชั้น','Two-storey house'],['ห้องใหม่ก่อนเข้าอยู่ ติดฟิล์มทั้งหลัง','A new home, filmed throughout before move-in.'],['b','a','b','a']],
